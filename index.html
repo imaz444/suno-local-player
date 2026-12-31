@@ -18,6 +18,11 @@
 <li><b>Notes on any line</b><p>Select words in the lyrics to highlight them and write a note. Your notes are kept on your PC.</p></li>
 <li><b>Save a song from its link</b><p>Paste a Suno song or playlist link. The audio, cover and lyrics go into your folder.</p></li>
 <li><b>A small player that stays on top</b><p>Keep the controls in a corner while you work in other windows.</p></li></ul></div></section>
+<section class="band" id="film"><div class="in filmrow">
+<div class="tall"><video id="cartoon" src="you-wrote-it.mp4" poster="you-wrote-it.webp" width="1080" height="1920" playsinline preload="none" aria-label="You wrote it, a 24-second cartoon with sound"><track kind="captions" src="you-wrote-it.vtt" srclang="en" label="English"></video><button id="playfilm" type="button">Play with sound, 24 seconds</button></div>
+<div><h2>A song walks in. It has forgotten its own words.</h2><p>In its defence, it was made in eleven seconds. The player holds up the lyrics, right on time, and keeps your notes on what they might mean.</p><p>The cartoon is a joke. The middle of the film is the real app, playing a made-up song.</p></div>
+</div></section>
+<script>{const v=document.getElementById('cartoon'),b=document.getElementById('playfilm');b.addEventListener('click',()=>{v.controls=true;b.hidden=true;v.play();v.focus()});v.onended=()=>{v.controls=false;b.textContent='Once more';b.hidden=false}}</script>
 <section class="band"><div class="in">
 <h2>How it looks</h2>
 <div class="shots">
