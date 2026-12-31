@@ -4,7 +4,7 @@ Suno Local Player is a Windows program that plays the songs you saved from Suno,
 You can add notes to lyrics, make playlists, repeat a part, and save a song or playlist from its Suno link.
 This repository holds only the downloads.
 
-**[Get the newest release](https://github.com/imaz444/suno-local-player/releases/latest)**
+**[Get Suno Local Player](https://imaz444.github.io/suno-local-player/)**, or go straight to the [newest release](https://github.com/imaz444/suno-local-player/releases/latest).
 
 Run the installer; nothing else has to be installed first. It is not signed yet, so Windows warns about an unknown
 publisher. Saving songs needs Microsoft Edge or Google Chrome on the PC. Only save songs you are allowed to keep.
