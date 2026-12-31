@@ -1,0 +1,23 @@
+Suno Local Player licence
+
+Copyright (c) 2026 the maker of Suno Local Player. All rights reserved.
+
+Suno Local Player is free to use, but it is not open source.
+
+You may
+- install and use Suno Local Player on as many of your own devices as you like, at home and at work, at no cost;
+- share the link to Suno Local Player's official download page.
+
+Without written permission you may not
+- sell, rent or sublicense Suno Local Player itself, or publish copies of it somewhere else;
+- change Suno Local Player itself, or publish another program made from it;
+- take Suno Local Player apart to get at its source code, except where the law allows this whatever a licence says;
+- use Suno Local Player's name or icon for another product.
+
+Parts made by others
+Suno Local Player contains programs made by others. They keep their own licences, and nothing here limits the rights those
+licences give you. They are listed in THIRD-PARTY.txt, in the folder resources\licenses of the installed program.
+
+No warranty
+Suno Local Player is provided as it is, without any warranty. As far as the law allows, its maker is not
+liable for damage that comes from using it or from not being able to use it.
